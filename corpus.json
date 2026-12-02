@@ -1,0 +1,21 @@
+{
+ "corpus": "pk/khyber-pakhtunkhwa/acts",
+ "path": "pakistan/khyber-pakhtunkhwa/acts",
+ "acts": 284,
+ "future_branch": "future",
+ "publisher": "Law, Parliamentary Affairs and Human Rights Department, Government of Khyber Pakhtunkhwa (KP Code)",
+ "name": "Khyber Pakhtunkhwa",
+ "code": "PK-KP",
+ "language": "en",
+ "coverage": "284 acts, 291 dated versions from 2025-02-13 to 2026-10-30",
+ "history": "in-force",
+ "history_from": "2025-02-13",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Law, Parliamentary Affairs and Human Rights Department, Government of Khyber Pakhtunkhwa (KP Code).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
